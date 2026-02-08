@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #503C3C;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.mainDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 40px;
+}
+
+h1,
+h3 {
+    color: #FFFFFF;
+}
+
+.inptfield {
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    outline: none;
+    border: rgb(45, 41, 41) solid 2px;
+    cursor: pointer;
+}
+.btn{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+.btn:disabled{
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+#error{
+    color: rgb(220, 72, 72);
+    font-size: medium;
+}
